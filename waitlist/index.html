@@ -14,12 +14,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Sora:wght@400;500;600&family=Martian+Mono:wght@400;500&family=Noto+Sans+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Sora:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
 <style>
 :root{color-scheme:light;
 --bg:#FFFFFF;--soft:#F6F8F9;--tint:#FDEEEC;--line:#E3EAEC;--ink:#012A38;--mute:#5B707A;
---sora:Sora,Inter,system-ui,sans-serif;--mono:"Martian Mono","IBM Plex Mono",ui-monospace,monospace;
+--sora:Sora,Inter,system-ui,sans-serif;
 --red:#E5484D;--red2:#CE3B40;--redsoft:#FCE6E5;--ok:#1F9D63;
 --shadow:0 1px 2px #2b20220a,0 12px 36px #2b202214;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box}
@@ -53,9 +53,8 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
 .fade:after{content:"";position:absolute;inset:auto 0 0;height:120px;background:linear-gradient(0deg,#fff,#fff0)}
 .hcopy{position:relative;z-index:2;max-width:580px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 4px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;color:var(--mute);box-shadow:0 2px 8px #2b20220d}
-.eyebrow{font:500 11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase}
-html[lang=ta] .eyebrow{text-transform:none;letter-spacing:.02em;font-family:var(--mono),"Noto Sans Tamil"}
-.eyebrow b{padding:3px 9px;border-radius:999px;background:var(--red);color:#fff;font:500 10.5px/1.4 var(--mono);letter-spacing:.07em}
+.eyebrow{font-size:13.5px;font-weight:500;color:#38525C}
+.eyebrow b{padding:3px 10px;border-radius:999px;background:var(--red);color:#fff;font-size:12.5px;font-weight:600}
 .live{width:7px;height:7px;border-radius:50%;background:var(--red);animation:pulse 1.8s infinite;flex:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #E5484D88}70%{box-shadow:0 0 0 8px #E5484D00}100%{box-shadow:0 0 0 0 #E5484D00}}
 h1{margin:18px 0 0;font-size:clamp(42px,5.2vw,66px);line-height:1.08;font-weight:400;letter-spacing:-.032em;text-wrap:balance}
@@ -129,8 +128,7 @@ body.lock{overflow:hidden}
 
 /* proof strip */
 .proof{position:relative;z-index:3;padding:8px 0 0}
-.mqT{margin:0 0 4px;text-align:center;font:500 11px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
-html[lang=ta] .mqT{text-transform:none;font-family:var(--mono),"Noto Sans Tamil"}
+.mqT{margin:0 0 4px;text-align:center;font-size:14px;font-weight:500;color:var(--mute)}
 .mq{overflow:hidden;padding:14px 0 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mq ul{display:flex;gap:10px;width:max-content;margin:0;padding:0;list-style:none;animation:mq 50s linear infinite}
 .mq li{display:flex;align-items:center;gap:8px;height:40px;padding:0 13px 0 5px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;white-space:nowrap}
@@ -142,8 +140,7 @@ html[lang=ta] .mqT{text-transform:none;font-family:var(--mono),"Noto Sans Tamil"
 
 /* sections */
 section{padding:88px 0}
-.kick{margin:0 0 14px;font:500 11.5px/1.4 var(--mono);color:var(--red);letter-spacing:.09em;text-transform:uppercase}
-html[lang=ta] .kick{font-family:var(--mono),"Noto Sans Tamil";text-transform:none;letter-spacing:.02em}
+.kick{margin:0 0 12px;font-size:15px;font-weight:600;color:var(--red)}
 h2{margin:0;font-size:clamp(30px,3.4vw,44px);line-height:1.14;font-weight:400;letter-spacing:-.028em;text-wrap:balance}
 html[lang=ta] h2{letter-spacing:-.02em;line-height:1.22;font-size:clamp(26px,3vw,38px)}
 .sub{margin:14px 0 0;color:var(--mute);font-size:17px;max-width:620px}
@@ -152,8 +149,7 @@ html[lang=ta] h2{letter-spacing:-.02em;line-height:1.22;font-size:clamp(26px,3vw
 .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .pain{border-radius:22px;border:1px solid var(--line);overflow:hidden;background:#fff;display:flex;flex-direction:column}
 .pain .q{padding:22px 24px 20px;background:var(--soft);font-size:18.5px;line-height:1.45;font-weight:400;letter-spacing:-.012em;flex:1}
-.pain .q small{display:block;margin-bottom:12px;font:500 11px/1.4 var(--mono);color:var(--red);letter-spacing:.09em;text-transform:uppercase}
-html[lang=ta] .pain .q small{text-transform:none}
+.pain .q small{display:block;margin-bottom:10px;font-size:14px;font-weight:600;color:var(--red)}
 .pain .f{display:flex;gap:10px;padding:16px 24px 18px;font-size:15px;color:var(--mute)}
 .pain .f svg{flex:none;margin-top:3px;color:var(--ok)}
 .pain .f b{color:var(--ink)}
@@ -207,7 +203,7 @@ footer a{text-decoration:none}
   .wrap{width:calc(100% - 28px)}
   nav .wrap{height:56px}
   .navmap{display:none}
-  .eyebrow{white-space:nowrap;font-size:10px;letter-spacing:.05em}.eyebrow b{font-size:10px;letter-spacing:.05em}
+  .eyebrow{white-space:nowrap;font-size:12.5px}.eyebrow b{font-size:11.5px}
   h1{margin-top:12px;font-size:36px}
   html[lang=ta] h1{font-size:28px}
   .lede{font-size:16.5px;margin-top:10px}
@@ -534,14 +530,17 @@ function mapStart(){
   }catch(e){map=null;return}
   let ok=false,err=0;
   map.on('sourcedata',e=>{if(e.sourceId==='omt'&&e.tile)ok=true});
+  if(S.ready)mapPins();
   map.on('error',e=>{if(e.sourceId==='omt'||/openfreemap/.test(String(e.error&&(e.error.url||e.error.message)||''))){if(++err>=3&&!ok)backup()}});
   setTimeout(()=>{if(!ok)backup()},9000);
+  map.on('idle',mapPins);
   map.on('load',()=>{mapPins();const a=map.getContainer().querySelector('.maplibregl-ctrl-attrib');if(a)a.classList.remove('maplibregl-compact-show')});
   let rt=0;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(map){map.fitBounds(bnd(),{padding:pad(),duration:0});cull()}},200)});
 }
 function backup(){if(!map||map._bk)return;map._bk=1;map.setStyle({version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,maxzoom:19}},layers:[{id:'bg',type:'background',paint:{'background-color':'#F7F1F0'}},{id:'osm',type:'raster',source:'osm',paint:{'raster-saturation':-.7,'raster-contrast':-.15,'raster-brightness-min':.12}}]})}
 function mapPins(){
-  if(!map||!S.ready||pins.length||!map.isStyleLoaded())return;
+  // markers only need the camera, not the tiles: draw them straight away so the strip is never empty
+  if(!map||!S.ready||pins.length)return;
   const list=[...S.cos].sort((x,y)=>(y.n>0)-(x.n>0)||(!!S.logos[y.name])-(!!S.logos[x.name])||y.n-x.n);
   for(const c of list){
     const el=document.createElement('div');el.className='pin'+(c.n?' hire':'');el.innerHTML=logo(c.name);
