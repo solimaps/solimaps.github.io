@@ -4,18 +4,18 @@
   "args": [
    "careers.zohocorp.com"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "freshworks": {
   "kind": "smartrecruiters",
   "args": [
    "Freshworks"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "chargebee": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "uniphore": {
   "kind": "workday",
@@ -24,238 +24,256 @@
    "wd503",
    "Uniphore"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "kissflow": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "kissflow.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "fourkites": {
   "kind": "greenhouse",
   "args": [
    "fourkites"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "ramco": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "madstreetden": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "disprz": {
   "kind": "keka",
   "args": [
    "disprz"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "facilio": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "superops": {
   "kind": "keka",
   "args": [
    "superops"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "rocketlane": {
   "kind": "kula",
   "args": [
    "rocketlane"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "gallabox": {
   "kind": "page",
   "args": [
    "https://wellfound.com/company/gallabox"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "highperformr": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "vajro": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "fieldproxy": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "auditcue": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "pando": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "pando.zohorecruit.com"
+  ],
+  "checked": "2026-12-03"
  },
  "onehash": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "pipecandy": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "yubi": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "go-yubi.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "m2p": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "bankbazaar": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "kaleidofin": {
   "kind": "page",
   "args": [
    "https://www.kaleidofin.com/careers"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "vivriti": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "northernarc": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "fundsindia": {
   "kind": "page",
   "args": [
    "https://www.fundsindia.com/careers"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "credopay": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "credopay.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "hypto": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "creditmantri": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "agnikul": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "agnikul.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "detect": {
   "kind": "page",
   "args": [
    "https://detecttechnologies.com/current-openings"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "eplane": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "eplane.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "blurgs": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "zuppa": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "raptee": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "waycool": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "samunnati": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "wizfreight": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "guvi": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "latentview": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "tiger": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "intellect": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "qube": {
   "kind": "page",
   "args": [
    "https://www.qubecinema.com:443/careers/"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "syncfusion": {
   "kind": "page",
   "args": [
    "https://www.syncfusion.com/careers/"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "nference": {
   "kind": "keka",
   "args": [
    "nference"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "aquaconnect": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "cynlr": {
   "kind": "freshteam",
   "args": [
    "cynlr"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "prescience": {
   "kind": "keka",
   "args": [
    "prescience"
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "stellapps": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "modulus": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "ynos": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "planys": {
   "kind": "none",
@@ -263,66 +281,72 @@
  },
  "datamoo": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "orangescape": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "karomi": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "zohorecruit",
+  "args": [
+   "karomi.zohorecruit.in"
+  ],
+  "checked": "2026-12-03"
  },
  "contus": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "vuram": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "xobin": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "rently": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "fresa": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "techjockey": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "chargemod": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "skilllync": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "ather": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "hexnode": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "klenty": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  },
  "kovai": {
-  "kind": "none",
-  "checked": "2026-11-25"
+  "kind": "page",
+  "args": [
+   "https://careers.kovai.co"
+  ],
+  "checked": "2026-12-03"
  },
  "netmeds": {
   "kind": "none",
-  "checked": "2026-11-25"
+  "checked": "2026-12-03"
  }
 }
