@@ -18,8 +18,13 @@
   "checked": "2026-12-10"
  },
  "uniphore": {
-  "kind": "none",
-  "checked": "2026-12-13"
+  "kind": "workday",
+  "args": [
+   "uniphore",
+   "wd503",
+   "Uniphore"
+  ],
+  "checked": "2026-12-16"
  },
  "kissflow": {
   "kind": "zohorecruit",
